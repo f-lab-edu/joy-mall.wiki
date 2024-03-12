@@ -1,5 +1,3 @@
-# JOYMALL
-
 <img width="284" alt="스크린샷 2024-03-04 21 17 07" src="https://github.com/f-lab-edu/joy-mall/assets/59166263/21393b6a-82dc-483b-a50f-78a794add032">
 
 ## 프로젝트 소개
