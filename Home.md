@@ -1,1 +1,6 @@
-Welcome to the joy-mall wiki!
+# JOYMALL
+
+- 쿠팡, 올리브영, 알리익스프레스 등과 같은 이커머스 서비스 구현 프로젝트
+
+# 화면 정의서
+
