@@ -24,3 +24,6 @@
 ## 프로젝트 버전 관리 및 협업 전략
 - [프로젝트 버전 관리 및 협업 전략](https://github.com/f-lab-edu/joy-mall/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B2%84%EC%A0%84-%EA%B4%80%EB%A6%AC-%EB%B0%8F-%ED%98%91%EC%97%85-%EC%A0%84%EB%9E%B5)
 
+## 스프린트 회고록
+- [스프린트 회고록](https://github.com/f-lab-edu/joy-mall/wiki/Sprint-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+
