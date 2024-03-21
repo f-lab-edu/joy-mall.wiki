@@ -27,3 +27,6 @@
 ## Sprint 회고록
 - [Sprint 회고록](https://github.com/f-lab-edu/joy-mall/wiki/Sprint-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
+## Communication 다이어그램
+- [Communication 다이어그램](https://github.com/f-lab-edu/joy-mall/wiki/Communication-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+
