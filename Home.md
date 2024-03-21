@@ -19,7 +19,6 @@
 # 위키 구성 요소
 
 ## 화면 정의서
-- [kakao oven](https://ovenapp.io/view/QgzymtXzH3aLl17q4fUEbdlzRmEcSCTs/)
 - [사용자 화면](https://github.com/f-lab-edu/joy-mall/wiki/%ED%99%94%EB%A9%B4-%EC%A0%95%EC%9D%98%EC%84%9C)
 
 ## 요구사항 정의서
