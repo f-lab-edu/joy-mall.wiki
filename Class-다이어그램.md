@@ -14,6 +14,9 @@
   - Use Case를 고려해봤을때 WishList 객체를 사용할때 Customer 클래스에 대한 모든 정보까지 알고 있을 필요가 없다고 생각했습니다. customerId를 객체가 생성될 때 스냅샷과 같이 저장해주어 결합도를 낮추었습니다.
 - OrderItem 클래스에서 Product와의 의존관계를 삭제하였습니다.
   - 너무 많은 의존관계를 통해 #1에선 Payment 클래스가 Seller 클래스까지 조회할 수 있게 되어있습니다. 따라서 OrderItem 클래스가 Product의 모든 정보를 알고 있을 필요가 없다고 생각했습니다. 만약 필요하다면 orderItem의 productId를 통해 조회하는 방법 이용하는 것이 결합도를 낮춰주고 유연하다고 생각했습니다.
+- Cart, CartItem 클래스 삭제
+  - Cart, CartItem 객체는 메모리 DB 또는 캐시를 이용하여 저장하는 방식으로 설계를 변경하였습니다.
+
 
 <br><br>
 
