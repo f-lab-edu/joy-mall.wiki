@@ -1,7 +1,7 @@
 - 작성자: hmmini
 - 작성일: 2023. 03. 21
 
-> #### 클래스의 속성 및 행위를 정의하고 클래스간의 의존관계를 나타냈습니다.
+> 클래스의 속성 및 행위를 정의하고 클래스간의 의존관계를 나타냈습니다.
 
 ## #2
 <img width="1677" alt="joy-mall-class-diagram_2" src="https://github.com/f-lab-edu/joy-mall/assets/59166263/ac4e230b-99c6-45eb-9de3-3566e08f92cf">
