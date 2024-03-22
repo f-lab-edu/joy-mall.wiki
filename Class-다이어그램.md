@@ -1,6 +1,21 @@
 - 작성자: hmmini
 - 작성일: 2023. 03. 21
 
-클래스의 속성 및 행위를 정의하고 클래스간의 의존관계를 나타냈습니다.
+> #### 클래스의 속성 및 행위를 정의하고 클래스간의 의존관계를 나타냈습니다.
 
+## #2
+<img width="1677" alt="joy-mall-class-diagram_2" src="https://github.com/f-lab-edu/joy-mall/assets/59166263/ac4e230b-99c6-45eb-9de3-3566e08f92cf">
+
+**수정된 사항**
+- Customer, Seller 클래스의 일련 번호 customerId, sellerId를 추가해줬습니다.
+  - 서비스가 확장성을 고려해 일련번호를 생성하였습니다.
+  - 요구사항 변경에 따른 유연성을 유지하기 위해서 수정하였습니다.
+- WishList 클래스에서 Customer와의 의존관계를 삭제하였습니다.
+  - Use Case를 고려해봤을때 WishList 객체를 사용할때 Customer 클래스에 대한 모든 정보까지 알고 있을 필요가 없다고 생각했습니다. customerId를 객체가 생성될 때 스냅샷과 같이 저장해주어 결합도를 낮추었습니다.
+- OrderItem 클래스에서 Product와의 의존관계를 삭제하였습니다.
+  - 너무 많은 의존관계를 통해 #1에선 Payment 클래스가 Seller 클래스까지 조회할 수 있게 되어있습니다. 따라서 OrderItem 클래스가 Product의 모든 정보를 알고 있을 필요가 없다고 생각했습니다. 만약 필요하다면 orderItem의 productId를 통해 조회하는 방법 이용하는 것이 결합도를 낮춰주고 유연하다고 생각했습니다.
+
+<br><br>
+
+## #1
 <img width="1676" alt="joy-mall-class-diagram" src="https://github.com/f-lab-edu/joy-mall/assets/59166263/66e21f79-8227-4f2a-b06f-4b58b6038d80">
