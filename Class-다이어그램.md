@@ -9,6 +9,8 @@
 **수정된 사항**
 - 오탈자 수정
 
+<br><br>
+
 
 ## #2
 <img width="1677" alt="joy-mall-class-diagram_2" src="https://github.com/f-lab-edu/joy-mall/assets/59166263/ac4e230b-99c6-45eb-9de3-3566e08f92cf">
