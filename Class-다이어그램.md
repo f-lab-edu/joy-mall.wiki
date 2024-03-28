@@ -5,9 +5,10 @@
 **JoyMall의 [도메인 영역](https://github.com/f-lab-edu/joy-mall/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%98%81%EC%97%AD)에 관한 글과 함께 봐주세요.**
 
 ## #3
-<img width="1669" alt="joy-mall-class-diagram_3" src="https://github.com/f-lab-edu/joy-mall/assets/59166263/27066de1-8c1a-473a-96f6-7d9a5c112c47">
+<img width="1671" alt="joy-mall-class-diagram_3" src="https://github.com/f-lab-edu/joy-mall/assets/59166263/d2eb15b8-dc90-4843-806f-c33b92f1c595">
 
 **수정된 사항**
+- 도메인 영역별로 클래스 위치 조정
 - 오탈자 수정
 
 <br><br>
