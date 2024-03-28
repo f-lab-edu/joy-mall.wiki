@@ -39,5 +39,8 @@
 ## Class 다이어그램
 - [Class 다이어그램](https://github.com/f-lab-edu/joy-mall/wiki/Class-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
 
+## 도메인 영역
+- [도메인 영역](https://github.com/f-lab-edu/joy-mall/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%98%81%EC%97%AD)
+
 ## ERD 다이어그램
 - [ERD 다이어그램](https://github.com/f-lab-edu/joy-mall/wiki/ERD-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
