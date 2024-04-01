@@ -44,3 +44,6 @@
 
 ## ERD 다이어그램
 - [ERD 다이어그램](https://github.com/f-lab-edu/joy-mall/wiki/ERD-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
+
+## 커밋 메세지 전략
+- [커밋 메세지 전략](https://github.com/f-lab-edu/joy-mall/wiki/%EC%BB%A4%EB%B0%8B-%EB%A9%94%EC%84%B8%EC%A7%80-%EC%A0%84%EB%9E%B5)
