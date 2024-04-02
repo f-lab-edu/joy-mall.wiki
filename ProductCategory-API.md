@@ -1,3 +1,8 @@
+작성자: hmmini <br>
+작성일: 23. 04. 03
+
+## 5. ProductCategory
+
 ###  **5-1. 등록**
 
 **POST** /products/{productId}/categories/{categoryId}
