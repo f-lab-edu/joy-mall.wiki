@@ -19,17 +19,17 @@
 <details>
 <summary>API 정의서 목록</summary>
 
-### [1. Customer](https://github.com/f-lab-edu/joy-mall/wiki/Customer-API)
-### [2. Seller](https://github.com/f-lab-edu/joy-mall/wiki/Seller-API)
-### [3. Product](https://github.com/f-lab-edu/joy-mall/wiki/Product-API)
-### [4. Category](https://github.com/f-lab-edu/joy-mall/wiki/Category-API)
-### [5. ProductCategory](https://github.com/f-lab-edu/joy-mall/wiki/ProductCategory-API)
-### [6. Order](https://github.com/f-lab-edu/joy-mall/wiki/Order-API)
-### [7. OrderItem](https://github.com/f-lab-edu/joy-mall/wiki/OrderItem-API)
-### [8. Payment](https://github.com/f-lab-edu/joy-mall/wiki/Payment-API)
-### [9. Delivery](https://github.com/f-lab-edu/joy-mall/wiki/Delivery-API)
-### [10. Address](https://github.com/f-lab-edu/joy-mall/wiki/Address-API)
-### [11. Review](https://github.com/f-lab-edu/joy-mall/wiki/Review-API)
-### [12. WishList](https://github.com/f-lab-edu/joy-mall/wiki/WishList-API)
+- [1. Customer](https://github.com/f-lab-edu/joy-mall/wiki/Customer-API)
+- [2. Seller](https://github.com/f-lab-edu/joy-mall/wiki/Seller-API)
+- [3. Product](https://github.com/f-lab-edu/joy-mall/wiki/Product-API)
+- [4. Category](https://github.com/f-lab-edu/joy-mall/wiki/Category-API)
+- [5. ProductCategory](https://github.com/f-lab-edu/joy-mall/wiki/ProductCategory-API)
+- [6. Order](https://github.com/f-lab-edu/joy-mall/wiki/Order-API)
+- [7. OrderItem](https://github.com/f-lab-edu/joy-mall/wiki/OrderItem-API)
+- [8. Payment](https://github.com/f-lab-edu/joy-mall/wiki/Payment-API)
+- [9. Delivery](https://github.com/f-lab-edu/joy-mall/wiki/Delivery-API)
+- [10. Address](https://github.com/f-lab-edu/joy-mall/wiki/Address-API)
+- [11. Review](https://github.com/f-lab-edu/joy-mall/wiki/Review-API)
+- [12. WishList](https://github.com/f-lab-edu/joy-mall/wiki/WishList-API)
 
 </details>
