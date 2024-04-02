@@ -1,3 +1,7 @@
+# 위키 소개
+
+# 위키 작성 목적
+
 # 위키 구성 요소
 
 - ### [용어 정의서](https://github.com/f-lab-edu/joy-mall/wiki/%EC%9A%A9%EC%96%B4-%EC%A0%95%EC%9D%98%EC%84%9C)
