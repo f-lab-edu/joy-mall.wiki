@@ -17,6 +17,9 @@
 - ### [API 정의서](https://github.com/f-lab-edu/joy-mall/wiki/API-%EC%A0%95%EC%9D%98%EC%84%9C)
 
 <details>
+
+<summary>hi</summary>
+
 ### [1. Customer](https://github.com/f-lab-edu/joy-mall/wiki/Customer-API)
 
 ### [2. Seller](https://github.com/f-lab-edu/joy-mall/wiki/Seller-API)
@@ -40,4 +43,5 @@
 ### [11. Review](https://github.com/f-lab-edu/joy-mall/wiki/Review-API)
 
 ### [12. WishList](https://github.com/f-lab-edu/joy-mall/wiki/WishList-API)
+
 </details>
