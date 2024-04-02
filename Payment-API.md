@@ -1,3 +1,8 @@
+작성자: hmmini <br>
+작성일: 23. 04. 03
+
+## 8. Payment
+
 ###  **8-1. 등록**
 
 **POST** /payments
