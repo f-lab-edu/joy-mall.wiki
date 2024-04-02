@@ -11,6 +11,7 @@
 - ### [ER 다이어그램](https://github.com/f-lab-edu/joy-mall/wiki/ER-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
 - ### [API 정의서](https://github.com/f-lab-edu/joy-mall/wiki/API-%EC%A0%95%EC%9D%98%EC%84%9C)
 
+<h3>
 <details>
 <summary>API 정의서 목록</summary>
 
@@ -28,3 +29,4 @@
 #### [12. WishList](https://github.com/f-lab-edu/joy-mall/wiki/WishList-API)
 
 </details>
+</h3>
