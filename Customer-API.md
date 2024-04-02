@@ -1,5 +1,3 @@
-## 1. Customer
-
 ### **1-1. 등록**
 
 **POST** /customers
