@@ -15,10 +15,9 @@
 - ### [도메인 영역](https://github.com/f-lab-edu/joy-mall/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%98%81%EC%97%AD)
 - ### [ER 다이어그램](https://github.com/f-lab-edu/joy-mall/wiki/ER-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
 - ### [API 정의서](https://github.com/f-lab-edu/joy-mall/wiki/API-%EC%A0%95%EC%9D%98%EC%84%9C)
-
 <details>
 
-<summary>hi</summary>
+<summary>목록</summary>
 
 ### [1. Customer](https://github.com/f-lab-edu/joy-mall/wiki/Customer-API)
 
