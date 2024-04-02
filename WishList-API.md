@@ -1,3 +1,8 @@
+작성자: hmmini <br>
+작성일: 23. 04. 03
+
+## 12. WishList
+
 ###  **12-1. 등록**
 
 **POST** /wishLists
