@@ -1,3 +1,8 @@
+작성자: hmmini <br>
+작성일: 23. 04. 03
+
+## 3. Product
+
 ###  **3-1. 등록**
 
 **POST** /products
