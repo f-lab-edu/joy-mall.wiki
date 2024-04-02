@@ -1,3 +1,8 @@
+작성자: hmmini <br>
+작성일: 23. 04. 03
+
+## 7. OrderItem
+
 ###  **7-1. 등록**
 
 **POST** /orders/{orderId}/products/{productId}
