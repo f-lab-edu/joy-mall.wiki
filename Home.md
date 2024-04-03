@@ -1,5 +1,7 @@
 <img width="284" alt="스크린샷 2024-03-04 21 17 07" src="https://github.com/f-lab-edu/joy-mall/assets/59166263/21393b6a-82dc-483b-a50f-78a794add032">
 
+[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fpak0426&count_bg=%230B1EEB&title_bg=%23847D7C&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
+
 ## 위키 소개
 
 조이몰(JoyMall) 프로젝트 위키는 조이몰 이커머스 플랫폼 개발을 위한 정보 저장소입니다. 이 위키는 공유해야 할 중요한 정보, 용어 정의서, 설계 과정 등을 포함하여 프로젝트의 모든 측면을 문서화하기 위해 작성되었습니다.
