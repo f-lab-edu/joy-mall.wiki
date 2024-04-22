@@ -20,4 +20,4 @@
 
 ### 다른 엔티티와 함께 반환해야 하는 경우
 - `Customer` 와 `Review` 를 함께 반환해야 하는 경우
-  - 응답 예: CustomerWithReviewsResponse
+  - 응답 예: `CustomerWithReviewsResponse`
