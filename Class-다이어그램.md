@@ -6,7 +6,7 @@
 
 ## #7
 
-<img width="1436" alt="image" src="https://github.com/f-lab-edu/joy-mall/assets/59166263/17814f98-5e73-444d-92fc-3e1e935f6076">
+<img width="1435" alt="image" src="https://github.com/f-lab-edu/joy-mall/assets/59166263/b96d7f0f-5db5-408b-87d9-9d4d3ff49451">
 
 **수정된 사항**
 - 의존관계 재수정
