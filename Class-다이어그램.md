@@ -4,6 +4,11 @@
 **클래스의 속성 및 행위를 정의하고 클래스간의 의존관계를 나타냈습니다.**
 **JoyMall의 [도메인 영역](https://github.com/f-lab-edu/joy-mall/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EC%98%81%EC%97%AD)에 관한 글과 함께 봐주세요.**
 
+## #7
+
+<img width="1436" alt="image" src="https://github.com/f-lab-edu/joy-mall/assets/59166263/17814f98-5e73-444d-92fc-3e1e935f6076">
+- 의존관계 재수정
+
 ## #6
 <img width="1675" alt="joy-mall-calss-diagram_6" src="https://github.com/f-lab-edu/joy-mall/assets/59166263/3d0cc227-4b86-4981-a63b-422292a6f562">
 
