@@ -32,3 +32,4 @@
 - ### [ER 다이어그램](https://github.com/f-lab-edu/joy-mall/wiki/ER-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
 - ### [DTO 컨벤션](https://github.com/f-lab-edu/joy-mall/wiki/DTO-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - ### [API 정의서](https://github.com/f-lab-edu/joy-mall/wiki/API-%EC%A0%95%EC%9D%98%EC%84%9C)
+- ### [아키텍처 정의서](https://github.com/f-lab-edu/joy-mall/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%A0%95%EC%9D%98%EC%84%9C)
