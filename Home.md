@@ -1,5 +1,5 @@
 
-<img width="805" alt="조이몰_로고" src="https://github.com/f-lab-edu/joy-mall/assets/59166263/ba7e721d-335d-467d-9458-22ed6efda5e3">
+<img width="500" alt="조이몰_로고" src="https://github.com/f-lab-edu/joy-mall/assets/59166263/ba7e721d-335d-467d-9458-22ed6efda5e3">
 
 [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Ff-lab-edu%2Fjoy-mall%2Fwiki&count_bg=%230B1EEB&title_bg=%23847D7C&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
 
